@@ -26,6 +26,7 @@ G-Portfolio/
 │   ├── layout.js             # Shared header (hover-rising dither beam), footer, transition canvas & toast
 │   └── main.js               # Glyph engine, Bayer dither cards, SVG displacement maps & interactivity
 ├── package.json
+├── vercel.json               # Static output & security headers config for Vercel
 ├── .gitignore
 ├── .nojekyll                 # Clean static serving on GitHub Pages
 └── README.md
@@ -46,5 +47,5 @@ python -m http.server 8080
 ```
 
 ## Deploy
-- **GitHub Pages**: Push to `main` to trigger `.github/workflows/deploy-pages.yml` (enable **Settings → Pages → Source: GitHub Actions**).
-- **Vercel**: Import `G-Portfolio` and deploy with default static settings.
+- **Vercel**: Import `SuryaSrekanth/G-Portfolio` in Vercel — `vercel.json` is preconfigured for instant static deployment from `.` (`outputDirectory: "."`).
+- **GitHub Pages**: Optional manual deploy via **Actions → Deploy Static Portfolio to GitHub Pages → Run workflow** (requires **Settings → Pages → Source: GitHub Actions**).

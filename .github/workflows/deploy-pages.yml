@@ -25,26 +25,28 @@ jobs:
 
       - name: Check required files exist
         run: |
-          for file in index.html work.html experience.html tools.html credentials.html contact.html favicon.svg styles/style.css scripts/tailwind.config.js scripts/layout.js scripts/main.js .nojekyll; do
+          for file in index.html work.html experience.html tools.html credentials.html contact.html favicon.svg vercel.json styles/style.css scripts/tailwind.config.js scripts/layout.js scripts/main.js .nojekyll; do
             if [ ! -f "$file" ]; then
               echo "Missing required file: $file"
               exit 1
             fi
           done
 
-      - name: Syntax check JavaScript files
+      - name: Syntax check JavaScript and JSON files
         uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Run node --check on scripts
+      - name: Run node --check on scripts and parse vercel.json
         run: |
           node --check scripts/tailwind.config.js
           node --check scripts/layout.js
           node --check scripts/main.js
+          node -e "JSON.parse(require('fs').readFileSync('vercel.json', 'utf8'))"
 
   deploy:
     name: Deploy to GitHub Pages
+    if: github.event_name == 'workflow_dispatch'
     needs: validate
     environment:
       name: github-pages
