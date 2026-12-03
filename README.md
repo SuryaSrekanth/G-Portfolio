@@ -2,6 +2,8 @@
 
 Multi-page minimalist kinetic micro-pixel glyph portfolio built with HTML, Tailwind CSS, and vanilla JavaScript.
 
+![G-Portfolio Dark Mode Preview](./assets/portfolio-dark.png)
+
 ## Project Structure
 ```text
 G-Portfolio/
@@ -19,6 +21,8 @@ G-Portfolio/
 ├── credentials.html          # Dedicated Education, Certifications & Languages page
 ├── contact.html              # Dedicated Contact page (direct channels + clear optical glass composer)
 ├── favicon.svg               # 3D sculpted monogram favicon
+├── assets/
+│   └── portfolio-dark.png    # Dark mode hero preview screenshot
 ├── styles/
 │   └── style.css             # Dark/Light CSS tokens, optical liquid glass, reduced-motion & hover rules
 ├── scripts/
