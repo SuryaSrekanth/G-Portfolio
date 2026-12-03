@@ -1,0 +1,228 @@
+/* Theme tokens consumed by Tailwind CSS (see scripts/tailwind.config.js) */
+:root {
+  --bg: #09090B;
+  --surface: #111114;
+  --surface-hover: #17171C;
+  --border: #232329;
+  --border-strong: #363640;
+  --ink: #F4F3EE;
+  --muted: #9898A2;
+  --subtle: #666670;
+  --accent: #EA580C;
+  --accent-soft: rgba(234, 88, 12, 0.14);
+  --glyph-base: rgba(244, 243, 238, 0.12);
+  --glyph-mid: rgba(244, 243, 238, 0.29);
+  --glyph-accent: rgba(234, 88, 12, 0.78);
+  --scrim-start: rgba(9, 9, 11, 0.32);
+  --scrim-mid: rgba(9, 9, 11, 0.42);
+  --scrim-end: rgba(9, 9, 11, 0.94);
+  --glass-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.0) 50%, rgba(255, 255, 255, 0.015) 100%);
+  --glass-rim: conic-gradient(from var(--g-angle, 130deg) at var(--gx, 24%) var(--gy, 18%), rgba(255, 255, 255, 0.56) 0deg, rgba(255, 255, 255, 0.22) 60deg, rgba(255, 255, 255, 0.06) 150deg, rgba(255, 255, 255, 0.34) 230deg, rgba(255, 255, 255, 0.08) 300deg, rgba(255, 255, 255, 0.56) 360deg);
+  --glass-specular: rgba(255, 255, 255, 0.14);
+  --glass-caustic: rgba(255, 255, 255, 0.04);
+  --glass-shadow:
+    0 24px 48px -20px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.36),
+    inset 1px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.10),
+    inset -1px 0 0 rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  --bg: #F6F5F0;
+  --surface: #ECEAE2;
+  --surface-hover: #E3E0D6;
+  --border: #D6D3C8;
+  --border-strong: #B8B4A6;
+  --ink: #111114;
+  --muted: #55555F;
+  --subtle: #787882;
+  --accent: #C2410C;
+  --accent-soft: rgba(194, 65, 12, 0.10);
+  --glyph-base: rgba(17, 17, 20, 0.28);
+  --glyph-mid: rgba(17, 17, 20, 0.56);
+  --glyph-accent: rgba(194, 65, 12, 0.95);
+  --scrim-start: rgba(246, 245, 240, 0.34);
+  --scrim-mid: rgba(246, 245, 240, 0.45);
+  --scrim-end: rgba(246, 245, 240, 0.95);
+  --glass-bg: linear-gradient(155deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.02) 50%, rgba(255, 255, 255, 0.10) 100%);
+  --glass-rim: conic-gradient(from var(--g-angle, 130deg) at var(--gx, 24%) var(--gy, 18%), rgba(255, 255, 255, 0.92) 0deg, rgba(17, 17, 20, 0.18) 75deg, rgba(17, 17, 20, 0.08) 160deg, rgba(255, 255, 255, 0.72) 235deg, rgba(17, 17, 20, 0.14) 305deg, rgba(255, 255, 255, 0.92) 360deg);
+  --glass-specular: rgba(255, 255, 255, 0.52);
+  --glass-caustic: rgba(255, 255, 255, 0.20);
+  --glass-shadow:
+    0 22px 44px -20px rgba(17, 17, 20, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 1px 0 0 rgba(255, 255, 255, 0.65),
+    inset 0 -1px 0 rgba(17, 17, 20, 0.10),
+    inset -1px 0 0 rgba(17, 17, 20, 0.06);
+  color-scheme: light;
+}
+
+/* Crisp accent text selection */
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* Minimalist hairline scrollbar */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+.hero-scrim {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 54%, var(--scrim-mid) 0%, transparent 78%),
+    linear-gradient(180deg, var(--scrim-start) 0%, transparent 34%, var(--scrim-end) 100%);
+}
+
+.footer-scrim {
+  background: linear-gradient(180deg, var(--bg) 0%, transparent 28%, transparent 72%, var(--scrim-end) 100%);
+}
+
+#nav-beam-canvas {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 44px;
+  pointer-events: none;
+  z-index: 5;
+  transform: translateZ(0);
+  will-change: transform;
+  image-rendering: pixelated;
+}
+
+/* Crystal clear liquid glass with neutral optical bevel & edge lens refraction */
+.liquid-glass-backdrop {
+  background-image:
+    linear-gradient(128deg, transparent 42%, var(--border-strong) 42.3%, transparent 42.6%),
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px, 22px 22px;
+  mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 42%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 94% 90% at 50% 50%, #000 42%, transparent 100%);
+}
+
+.liquid-glass-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-filter, url(#liquid-glass-lens-0));
+  -webkit-backdrop-filter: var(--glass-filter, url(#liquid-glass-lens-0));
+  box-shadow: var(--glass-shadow);
+}
+
+.liquid-glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  background: var(--glass-rim);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.liquid-glass-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(210px circle at var(--gx, 22%) var(--gy, 18%), var(--glass-specular) 0%, var(--glass-caustic) 28%, transparent 64%),
+    linear-gradient(120deg, transparent 10%, var(--glass-specular) 14%, transparent 19%);
+  opacity: calc(0.24 + 0.76 * var(--ga, 0));
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 280ms ease;
+}
+
+/* Precision corner registration ticks that appear on hover */
+.corner-ticks::before,
+.corner-ticks::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.corner-ticks::before {
+  background:
+    linear-gradient(var(--accent), var(--accent)) top left / 7px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) top left / 1px 7px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) top right / 7px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) top right / 1px 7px no-repeat;
+}
+
+.corner-ticks::after {
+  background:
+    linear-gradient(var(--accent), var(--accent)) bottom left / 7px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) bottom left / 1px 7px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) bottom right / 7px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) bottom right / 1px 7px no-repeat;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .corner-ticks:hover::before,
+  .corner-ticks:hover::after {
+    opacity: 0.85;
+  }
+
+  .hover-gate--transform:hover {
+    transform: scale(1.05);
+  }
+
+  .hover-gate--link:hover {
+    transform: scale(1.05);
+  }
+}
+
+/* Respect OS reduced-motion preference across CSS animations and transforms */
+@media (prefers-reduced-motion: reduce) {
+  html.scroll-smooth {
+    scroll-behavior: auto;
+  }
+
+  .animate-slow-spin {
+    animation: none !important;
+  }
+
+  .corner-ticks::before,
+  .corner-ticks::after,
+  .liquid-glass-card::after {
+    transition: none;
+  }
+
+  .hover-gate--transform:hover,
+  .hover-gate--link:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,67 @@
+name: Deploy Static Portfolio to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validate static files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required files exist
+        run: |
+          for file in index.html work.html experience.html tools.html credentials.html contact.html favicon.svg styles/style.css scripts/tailwind.config.js scripts/layout.js scripts/main.js .nojekyll; do
+            if [ ! -f "$file" ]; then
+              echo "Missing required file: $file"
+              exit 1
+            fi
+          done
+
+      - name: Syntax check JavaScript files
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run node --check on scripts
+        run: |
+          node --check scripts/tailwind.config.js
+          node --check scripts/layout.js
+          node --check scripts/main.js
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: validate
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

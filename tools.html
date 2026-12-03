@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="scroll-smooth bg-ground text-ink">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tools & Stack — Surya Srekanth ⌖</title>
+  <meta name="description" content="Technical capabilities across Python, JavaScript, MERN Stack, SQL databases, Gemini API, LangChain, LangGraph, and cloud tooling." />
+  <meta property="og:title" content="Tools & Stack — Surya Srekanth ⌖" />
+  <meta property="og:description" content="Technical capabilities across Python, JavaScript, MERN Stack, SQL databases, Gemini API, LangChain, LangGraph, and cloud tooling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://suryasrekanth.vercel.app" />
+  <meta name="theme-color" content="#09090B" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="./scripts/tailwind.config.js"></script>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body data-page="tools" data-motion="running" class="group m-0 bg-ground text-ink font-sans antialiased overflow-x-hidden transition-colors duration-300">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="relative pt-24 sm:pt-28 pb-12 sm:pb-16 overflow-hidden border-b border-hairline" data-glyph-section="hero">
+      <canvas class="glyph-canvas absolute inset-0 w-full h-full pointer-events-none" data-kind="hero" aria-hidden="true"></canvas>
+      <div class="hero-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-3 flex items-center gap-2">
+            <span>[03]</span>
+            <a href="index.html" data-nav="home" class="nav-link text-muted hover:text-ink transition-colors">← Home</a>
+          </p>
+          <h1 class="font-display text-4xl sm:text-6xl font-semibold tracking-[-0.03em] leading-[0.96] text-ink scramble-load" data-text="Tools & Stack">Tools &amp; Stack</h1>
+        </div>
+        <p class="text-sm sm:text-[15px] leading-relaxed text-muted max-w-md">Core languages, MERN full-stack architecture, relational &amp; NoSQL databases, applied AI frameworks, and deployment tooling.</p>
+      </div>
+    </section>
+
+    <section class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-hairline">
+          <p class="font-mono text-xs uppercase tracking-wider text-muted">Filter stack categories</p>
+          <div class="flex flex-wrap items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider" role="group" aria-label="Filter technical skills">
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="all" aria-pressed="true">All</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="languages" aria-pressed="false">Languages</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="mern" aria-pressed="false">MERN</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="frontend" aria-pressed="false">Frontend</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="databases" aria-pressed="false">Databases</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="ai" aria-pressed="false">AI / GenAI</button>
+            <button type="button" class="stack-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-2.5 py-1 rounded-sm" data-stack="tools" aria-pressed="false">Tools</button>
+          </div>
+        </div>
+
+        <div class="relative mt-10">
+          <div class="liquid-glass-backdrop absolute -inset-4 pointer-events-none opacity-90" aria-hidden="true"></div>
+          <div class="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="languages">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">Languages</span><span class="text-accent">01</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Python</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">JavaScript</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">SQL</span>
+              </div>
+            </div>
+
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="mern">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">MERN Stack</span><span class="text-accent">02</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">MongoDB (NoSQL)</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Express.js</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">React.js</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Node.js</span>
+              </div>
+            </div>
+
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="frontend">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">Frontend</span><span class="text-accent">03</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">HTML</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">CSS</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Tailwind CSS</span>
+              </div>
+            </div>
+
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="databases">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">Databases</span><span class="text-accent">04</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">PostgreSQL</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">MySQL</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">SQLite</span>
+              </div>
+            </div>
+
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="ai">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">AI / GenAI</span><span class="text-accent">05</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Gemini API</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">LangChain</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">LangGraph</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">LLM App Dev</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Prompt Engineering</span>
+              </div>
+            </div>
+
+            <div class="stack-card liquid-glass-card rounded-2xl p-6 sm:p-7 transition-opacity duration-200" data-group="tools">
+              <div class="relative z-10 flex items-center justify-between font-mono text-xs uppercase tracking-widest mb-4">
+                <span class="text-ink">Tools &amp; Cloud</span><span class="text-accent">06</span>
+              </div>
+              <div class="relative z-10 flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Git</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">GitHub</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Docker</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Supabase</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Vercel</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Render</span>
+                <span class="px-2.5 py-1 bg-[color-mix(in_srgb,var(--bg)_22%,transparent)] border border-hairline-strong/65 rounded-md font-mono text-xs text-ink">Postman</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./scripts/layout.js" defer></script>
+  <script src="./scripts/main.js" defer></script>
+</body>
+</html>

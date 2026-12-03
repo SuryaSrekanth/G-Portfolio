@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="scroll-smooth bg-ground text-ink">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work & Projects — Surya Srekanth ⌖</title>
+  <meta name="description" content="Shipped MERN full-stack and applied AI projects by Surya Srekanth." />
+  <meta property="og:title" content="Work & Projects — Surya Srekanth ⌖" />
+  <meta property="og:description" content="Shipped MERN full-stack and applied AI projects by Surya Srekanth." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://suryasrekanth.vercel.app" />
+  <meta name="theme-color" content="#09090B" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="./scripts/tailwind.config.js"></script>
+  <link rel="stylesheet" href="./styles/style.css" />
+</head>
+<body data-page="work" data-motion="running" class="group m-0 bg-ground text-ink font-sans antialiased overflow-x-hidden transition-colors duration-300">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="relative pt-24 sm:pt-28 pb-12 sm:pb-16 overflow-hidden border-b border-hairline" data-glyph-section="hero">
+      <canvas class="glyph-canvas absolute inset-0 w-full h-full pointer-events-none" data-kind="hero" aria-hidden="true"></canvas>
+      <div class="hero-scrim absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p class="font-mono text-xs tracking-[0.2em] uppercase text-accent mb-3 flex items-center gap-2">
+            <span>[01]</span>
+            <a href="index.html" data-nav="home" class="nav-link text-muted hover:text-ink transition-colors">← Home</a>
+          </p>
+          <h1 class="font-display text-4xl sm:text-6xl font-semibold tracking-[-0.03em] leading-[0.96] text-ink scramble-load" data-text="Work & Projects">Work &amp; Projects</h1>
+        </div>
+        <p class="text-sm sm:text-[15px] leading-relaxed text-muted max-w-md">Full-stack MERN and applied AI applications built around real industrial workflows and deployed to production.</p>
+      </div>
+    </section>
+
+    <section class="py-16 sm:py-24 border-b border-hairline">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-hairline">
+          <p class="font-mono text-xs uppercase tracking-wider text-muted">Filter by discipline</p>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-wider" role="group" aria-label="Filter projects by category">
+            <button type="button" class="project-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-3 py-1.5 rounded-sm" data-filter="all" aria-pressed="true">All (3)</button>
+            <button type="button" class="project-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-3 py-1.5 rounded-sm" data-filter="ai" aria-pressed="false">Applied AI (2)</button>
+            <button type="button" class="project-filter border border-hairline text-muted bg-transparent hover:border-hairline-strong hover:text-ink aria-[pressed=true]:border-accent aria-[pressed=true]:bg-accent-soft aria-[pressed=true]:text-ink transition-all duration-200 active:scale-[0.97] px-3 py-1.5 rounded-sm" data-filter="fullstack" aria-pressed="false">Full Stack (1)</button>
+          </div>
+        </div>
+
+        <div class="divide-y divide-hairline">
+          <article class="project-item corner-ticks relative overflow-hidden transition-colors duration-300 hover:bg-surface/45 py-10 sm:py-12 px-3 sm:px-5 -mx-3 sm:-mx-5 rounded-sm grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8" data-category="fullstack">
+            <canvas class="project-dither-canvas absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+            <div class="relative z-10 lg:col-span-4 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-3 font-mono text-xs text-subtle mb-3">
+                  <span class="text-accent">01</span><span>/</span><span>Full Stack Platform</span>
+                </div>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink scramble-hover" data-text="LostNest">LostNest</h2>
+                <p class="font-mono text-xs text-muted mt-1">Lost &amp; Found Platform</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">MongoDB</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Express</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">React</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Node.js</span>
+              </div>
+            </div>
+            <div class="relative z-10 lg:col-span-5 flex flex-col justify-center gap-3 text-sm sm:text-[15px] leading-relaxed text-muted">
+              <p>Built a full-stack lost and found app with <span class="text-ink">JWT login</span>, <span class="text-ink">bcrypt hashing</span>, and <span class="text-ink">10 REST API endpoints</span>.</p>
+              <p>Added ownership-proof claims and a <span class="text-ink">MongoDB TTL auto-purge</span>; deployed across Vercel, Render, and MongoDB Atlas.</p>
+            </div>
+            <div class="relative z-10 lg:col-span-3 flex lg:flex-col items-start lg:items-end justify-start lg:justify-between gap-3 font-mono text-xs uppercase tracking-wider">
+              <div class="hidden lg:flex items-center gap-2.5 text-subtle">
+                <span class="project-coords text-[10px] tracking-widest opacity-0 transition-opacity duration-200 tabular-nums" aria-hidden="true"></span>
+                <span class="text-lg" aria-hidden="true">◈</span>
+              </div>
+              <div class="flex flex-wrap lg:flex-col items-end gap-2.5">
+                <a href="https://lostnest.vercel.app/" target="_blank" rel="noopener noreferrer" class="transition-all duration-200 active:scale-[0.97] inline-flex items-center gap-2 px-3.5 py-2 border border-hairline text-ink hover:border-accent rounded-sm bg-ground/70 backdrop-blur-[2px]">
+                  <span>Live Demo</span><span class="text-accent" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/SuryaSrekanth/lostnest" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 text-muted hover:text-ink transition-colors">
+                  <span>GitHub Repo</span><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item corner-ticks relative overflow-hidden transition-colors duration-300 hover:bg-surface/45 py-10 sm:py-12 px-3 sm:px-5 -mx-3 sm:-mx-5 rounded-sm grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8" data-category="ai">
+            <canvas class="project-dither-canvas absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+            <div class="relative z-10 lg:col-span-4 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-3 font-mono text-xs text-subtle mb-3">
+                  <span class="text-accent">02</span><span>/</span><span>Applied AI · Industrial</span>
+                </div>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink scramble-hover" data-text="AI Textile Defect Assistant">AI Textile Defect Assistant</h2>
+                <p class="font-mono text-xs text-muted mt-1">Yarn Quality Diagnostics</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Python</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Streamlit</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Gemini API</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Docker</span>
+              </div>
+            </div>
+            <div class="relative z-10 lg:col-span-5 flex flex-col justify-center gap-3 text-sm sm:text-[15px] leading-relaxed text-muted">
+              <p>Built an AI-powered web app that turns raw yarn test data into a structured <span class="text-ink">quality rating, root causes, corrective fixes, and a PDF report</span>.</p>
+              <p>Designed around real laboratory workflows drawn directly from <span class="text-ink">5+ years of yarn quality testing</span>.</p>
+            </div>
+            <div class="relative z-10 lg:col-span-3 flex lg:flex-col items-start lg:items-end justify-start lg:justify-between gap-3 font-mono text-xs uppercase tracking-wider">
+              <div class="hidden lg:flex items-center gap-2.5 text-subtle">
+                <span class="project-coords text-[10px] tracking-widest opacity-0 transition-opacity duration-200 tabular-nums" aria-hidden="true"></span>
+                <span class="text-lg" aria-hidden="true">⌖</span>
+              </div>
+              <div class="flex flex-wrap lg:flex-col items-end gap-2.5">
+                <a href="https://ai-yarn-defect-assistant.streamlit.app/" target="_blank" rel="noopener noreferrer" class="transition-all duration-200 active:scale-[0.97] inline-flex items-center gap-2 px-3.5 py-2 border border-hairline text-ink hover:border-accent rounded-sm bg-ground/70 backdrop-blur-[2px]">
+                  <span>Live Demo</span><span class="text-accent" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/SuryaSrekanth/ai-yarn-defect-assistant" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 text-muted hover:text-ink transition-colors">
+                  <span>GitHub Repo</span><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item corner-ticks relative overflow-hidden transition-colors duration-300 hover:bg-surface/45 py-10 sm:py-12 px-3 sm:px-5 -mx-3 sm:-mx-5 rounded-sm grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8" data-category="ai">
+            <canvas class="project-dither-canvas absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+            <div class="relative z-10 lg:col-span-4 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-3 font-mono text-xs text-subtle mb-3">
+                  <span class="text-accent">03</span><span>/</span><span>Applied AI · Conversational</span>
+                </div>
+                <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink scramble-hover" data-text="AI Resume Chatbot">AI Resume Chatbot</h2>
+                <p class="font-mono text-xs text-muted mt-1">Interactive Recruiter Query Bot</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Python</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">Streamlit</span>
+                <span class="px-2 py-0.5 border border-hairline font-mono text-[11px] text-muted">LLM API</span>
+              </div>
+            </div>
+            <div class="relative z-10 lg:col-span-5 flex flex-col justify-center gap-3 text-sm sm:text-[15px] leading-relaxed text-muted">
+              <p>Built and deployed a conversational assistant that lets recruiters <span class="text-ink">query resume details interactively</span> and receive grounded, context-aware answers.</p>
+            </div>
+            <div class="relative z-10 lg:col-span-3 flex lg:flex-col items-start lg:items-end justify-start lg:justify-between gap-3 font-mono text-xs uppercase tracking-wider">
+              <div class="hidden lg:flex items-center gap-2.5 text-subtle">
+                <span class="project-coords text-[10px] tracking-widest opacity-0 transition-opacity duration-200 tabular-nums" aria-hidden="true"></span>
+                <span class="text-lg" aria-hidden="true">⌘</span>
+              </div>
+              <div class="flex flex-wrap lg:flex-col items-end gap-2.5">
+                <a href="https://resume-ai-bot.streamlit.app/" target="_blank" rel="noopener noreferrer" class="transition-all duration-200 active:scale-[0.97] inline-flex items-center gap-2 px-3.5 py-2 border border-hairline text-ink hover:border-accent rounded-sm bg-ground/70 backdrop-blur-[2px]">
+                  <span>Live Demo</span><span class="text-accent" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/SuryaSrekanth/resume-ai-bot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-1.5 text-muted hover:text-ink transition-colors">
+                  <span>GitHub Repo</span><span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="./scripts/layout.js" defer></script>
+  <script src="./scripts/main.js" defer></script>
+</body>
+</html>

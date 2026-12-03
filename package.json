@@ -1,0 +1,16 @@
+{
+  "name": "fresh",
+  "version": "1.0.0",
+  "description": "Multi-page minimalist kinetic micro-pixel glyph portfolio built with HTML, Tailwind CSS, and vanilla JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "border-beam": "^1.4.1"
+  }
+}
